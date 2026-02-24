@@ -8,7 +8,7 @@ import WhyChoose from "./components/whyChoose";
 import StatsSection from "./components/StatsSection";
 import FeaturesSection from './components/FeaturesSection';
 import CTASection from './components/CTASection';
-import Footer from './components/footer';
+import Footer from './components/Footer';
 
 
 function App() {
